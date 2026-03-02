@@ -41,7 +41,9 @@ def plot_latency_distribution(
     p99 = float(np.percentile(arr, 99))
 
     fig, ax = plt.subplots(figsize=(10, 5))
-    ax.hist(arr, bins=bins, color="steelblue", edgecolor="white", linewidth=0.4)
+    log_bins = np.logspace(np.log10(max(arr.min(), 1e-3)), np.log10(arr.max()), bins)
+    ax.hist(arr, bins=log_bins, color="steelblue", edgecolor="white", linewidth=0.4)
+    ax.set_xscale("log")
 
     percentile_styles = [
         (p50, "p50", "green"),
