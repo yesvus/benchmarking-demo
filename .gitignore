@@ -1,0 +1,19 @@
+# Generated output
+latency_distribution.png
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.eggs/
+dist/
+build/
+.env
+.venv
+env/
+venv/
+
+# Pytest
+.pytest_cache/
+.coverage
+htmlcov/
